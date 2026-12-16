@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T04:50:13+00:00",
+  "generated_at_utc": "2026-12-16T20:00:35+00:00",
   "price_as_of": "2026-12-15",
   "etfs": [
     {
@@ -19,7 +19,45 @@
         "confirmed": true,
         "days": 1
       },
-      "annualized_volatility_pct": 30.278081929913387
+      "annualized_volatility_pct": 32.01510442365457
+    },
+    {
+      "code": "00956",
+      "name": "中信日經高股息",
+      "price": 13.13,
+      "change": -0.13,
+      "change_pct": -0.9803921568627451,
+      "event_count_this_year": 4,
+      "dividend_yield_pct_est": 8.073115003808073,
+      "latest_distribution": {
+        "date": "2026-10-19",
+        "amount": 0.3
+      },
+      "next_distribution": {
+        "date": "2027-01-18",
+        "confirmed": false,
+        "days": 33
+      },
+      "annualized_volatility_pct": 23.205269067930757
+    },
+    {
+      "code": "00771",
+      "name": "元大US高息特別股",
+      "price": 14.54,
+      "change": 0.01,
+      "change_pct": 0.06882312456985548,
+      "event_count_this_year": 4,
+      "dividend_yield_pct_est": 5.777166437414031,
+      "latest_distribution": {
+        "date": "2026-11-20",
+        "amount": 0.21
+      },
+      "next_distribution": {
+        "date": "2027-02-19",
+        "confirmed": false,
+        "days": 65
+      },
+      "annualized_volatility_pct": 12.103438932362282
     },
     {
       "code": "00972",
@@ -38,7 +76,26 @@
         "confirmed": false,
         "days": 0
       },
-      "annualized_volatility_pct": 23.17495304423257
+      "annualized_volatility_pct": 25.916199657336485
+    },
+    {
+      "code": "00717",
+      "name": "富邦美國特別股",
+      "price": 13.44,
+      "change": 0.03,
+      "change_pct": 0.22371364653243847,
+      "event_count_this_year": 4,
+      "dividend_yield_pct_est": 4.196428571428571,
+      "latest_distribution": {
+        "date": "2026-10-19",
+        "amount": 0.141
+      },
+      "next_distribution": {
+        "date": "2027-01-18",
+        "confirmed": false,
+        "days": 33
+      },
+      "annualized_volatility_pct": 21.39043320300928
     }
   ],
   "green_energy": {
