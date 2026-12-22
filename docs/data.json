@@ -1,15 +1,34 @@
 {
-  "generated_at_utc": "2026-12-21T19:54:12+00:00",
-  "price_as_of": "2026-12-18",
+  "generated_at_utc": "2026-12-22T17:38:56+00:00",
+  "price_as_of": "2026-12-21",
   "etfs": [
+    {
+      "code": "00712",
+      "name": "復華富時不動產",
+      "price": 6.48,
+      "change": 0.05,
+      "change_pct": 0.7776049766718507,
+      "event_count_this_year": 4,
+      "dividend_yield_pct_est": 12.654320987654321,
+      "latest_distribution": {
+        "date": "2026-12-17",
+        "amount": 0.195
+      },
+      "next_distribution": {
+        "date": "2027-03-18",
+        "confirmed": false,
+        "days": 86
+      },
+      "annualized_volatility_pct": 34.69940171032304
+    },
     {
       "code": "00956",
       "name": "中信日經高股息",
-      "price": 13.12,
-      "change": 0.21,
-      "change_pct": 1.626646010844307,
+      "price": 13.16,
+      "change": 0.04,
+      "change_pct": 0.3048780487804878,
       "event_count_this_year": 4,
-      "dividend_yield_pct_est": 8.079268292682928,
+      "dividend_yield_pct_est": 8.054711246200608,
       "latest_distribution": {
         "date": "2026-10-19",
         "amount": 0.3
@@ -17,18 +36,18 @@
       "next_distribution": {
         "date": "2027-01-18",
         "confirmed": false,
-        "days": 28
+        "days": 27
       },
-      "annualized_volatility_pct": 21.06346205002335
+      "annualized_volatility_pct": 20.39028232881616
     },
     {
       "code": "00771",
       "name": "元大US高息特別股",
-      "price": 14.57,
-      "change": 0.06,
-      "change_pct": 0.41350792556857335,
+      "price": 14.49,
+      "change": -0.08,
+      "change_pct": -0.5490734385724091,
       "event_count_this_year": 4,
-      "dividend_yield_pct_est": 5.765271105010294,
+      "dividend_yield_pct_est": 5.797101449275361,
       "latest_distribution": {
         "date": "2026-11-20",
         "amount": 0.21
@@ -36,18 +55,18 @@
       "next_distribution": {
         "date": "2027-02-19",
         "confirmed": false,
-        "days": 60
+        "days": 59
       },
-      "annualized_volatility_pct": 12.02300754487515
+      "annualized_volatility_pct": 12.175796245308264
     },
     {
       "code": "00960",
       "name": "野村全球航運龍頭",
-      "price": 21.28,
-      "change": 0.41,
-      "change_pct": 1.9645424053665546,
+      "price": 21.73,
+      "change": 0.45,
+      "change_pct": 2.1146616541353382,
       "event_count_this_year": 4,
-      "dividend_yield_pct_est": 4.487781954887218,
+      "dividend_yield_pct_est": 4.3948458352508055,
       "latest_distribution": {
         "date": "2026-10-19",
         "amount": 0.28
@@ -55,18 +74,18 @@
       "next_distribution": {
         "date": "2027-01-18",
         "confirmed": false,
-        "days": 28
+        "days": 27
       },
-      "annualized_volatility_pct": 34.89078495463222
+      "annualized_volatility_pct": 33.52828016046312
     },
     {
       "code": "00972",
       "name": "野村日本動能高息",
-      "price": 21.69,
-      "change": 0.28,
-      "change_pct": 1.3078000934142926,
+      "price": 21.84,
+      "change": 0.15,
+      "change_pct": 0.6915629322268326,
       "event_count_this_year": 4,
-      "dividend_yield_pct_est": 4.287690179806362,
+      "dividend_yield_pct_est": 4.258241758241758,
       "latest_distribution": {
         "date": "2026-12-16",
         "amount": 0.22
@@ -74,18 +93,18 @@
       "next_distribution": {
         "date": "2027-03-17",
         "confirmed": false,
-        "days": 86
+        "days": 85
       },
-      "annualized_volatility_pct": 24.00305549311898
+      "annualized_volatility_pct": 23.434066704275388
     },
     {
       "code": "00717",
       "name": "富邦美國特別股",
-      "price": 13.6,
-      "change": 0.25,
-      "change_pct": 1.8726591760299627,
+      "price": 13.75,
+      "change": 0.15,
+      "change_pct": 1.1029411764705883,
       "event_count_this_year": 4,
-      "dividend_yield_pct_est": 4.147058823529411,
+      "dividend_yield_pct_est": 4.101818181818182,
       "latest_distribution": {
         "date": "2026-10-19",
         "amount": 0.141
@@ -93,197 +112,197 @@
       "next_distribution": {
         "date": "2027-01-18",
         "confirmed": false,
-        "days": 28
+        "days": 27
       },
-      "annualized_volatility_pct": 19.2192228086958
+      "annualized_volatility_pct": 19.014320151533763
     }
   ],
   "green_energy": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "universe_count": 27,
     "top": [
       {
-        "code": "6944",
-        "name": "兆聯實業",
-        "close": 585.0,
-        "change": 20.0,
-        "pct": 3.5398230088495577
+        "code": "3708",
+        "name": "上緯控股",
+        "close": 96.8,
+        "change": 4.4,
+        "pct": 4.761904761904763
       },
       {
-        "code": "8438",
-        "name": "昶昕",
-        "close": 53.0,
-        "change": 1.8,
-        "pct": 3.515625
-      },
-      {
-        "code": "6994",
-        "name": "富威電力",
-        "close": 13.45,
-        "change": 0.45,
-        "pct": 3.4615384615384617
+        "code": "2072",
+        "name": "世紀能源",
+        "close": 81.8,
+        "change": 3.4,
+        "pct": 4.336734693877552
       },
       {
         "code": "6887",
         "name": "寶綠特-KY",
-        "close": 25.9,
-        "change": 0.7,
-        "pct": 2.7777777777777777
+        "close": 26.85,
+        "change": 0.95,
+        "pct": 3.6679536679536677
       },
       {
-        "code": "3708",
-        "name": "上緯控股",
-        "close": 92.4,
-        "change": 2.2,
-        "pct": 2.4390243902439024
+        "code": "7818",
+        "name": "溢泰實業",
+        "close": 52.9,
+        "change": 1.8,
+        "pct": 3.522504892367906
       },
       {
-        "code": "6951",
-        "name": "青新-創",
-        "close": 54.7,
-        "change": 1.0,
-        "pct": 1.8621973929236497
+        "code": "7610",
+        "name": "聯友金屬-創",
+        "close": 785.0,
+        "change": 25.0,
+        "pct": 3.289473684210526
       },
       {
-        "code": "8341",
-        "name": "日友",
-        "close": 71.4,
-        "change": 1.2,
-        "pct": 1.7094017094017093
-      },
-      {
-        "code": "6581",
-        "name": "鋼聯",
-        "close": 109.5,
-        "change": 1.5,
-        "pct": 1.3888888888888888
+        "code": "6869",
+        "name": "雲豹能源",
+        "close": 56.1,
+        "change": 1.7,
+        "pct": 3.125
       },
       {
         "code": "7786",
         "name": "東方風能",
-        "close": 98.0,
-        "change": 1.0,
-        "pct": 1.0309278350515463
+        "close": 100.5,
+        "change": 2.5,
+        "pct": 2.5510204081632653
       },
       {
-        "code": "9930",
-        "name": "中聯資源",
-        "close": 57.7,
-        "change": 0.2,
-        "pct": 0.34782608695652173
+        "code": "8473",
+        "name": "山林水",
+        "close": 34.25,
+        "change": 0.8,
+        "pct": 2.391629297458894
+      },
+      {
+        "code": "6873",
+        "name": "泓德能源",
+        "close": 37.8,
+        "change": 0.8,
+        "pct": 2.1621621621621623
+      },
+      {
+        "code": "4582",
+        "name": "聚恆-創",
+        "close": 15.15,
+        "change": 0.3,
+        "pct": 2.02020202020202
       }
     ]
   },
   "taiex": {
-    "date": "2026-12-18",
-    "value": 38437.38,
-    "change": 170.15,
-    "pct": 0.4446363115386194
+    "date": "2026-12-21",
+    "value": 39520.69,
+    "change": 1083.31,
+    "pct": 2.818376278508056
   },
   "institutional_flow": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "top_buy": [
-      {
-        "code": "00631L",
-        "name": "元大台灣50正2",
-        "net_lots": 126882
-      },
       {
         "code": "00685L",
         "name": "群益臺灣加權正2",
-        "net_lots": 121698
+        "net_lots": 133020
       },
       {
-        "code": "009816",
-        "name": "凱基台灣TOP50",
-        "net_lots": 45614
+        "code": "00631L",
+        "name": "元大台灣50正2",
+        "net_lots": 113827
       },
       {
         "code": "0050",
         "name": "元大台灣50",
-        "net_lots": 28807
+        "net_lots": 54017
       },
       {
-        "code": "2317",
-        "name": "鴻海",
-        "net_lots": 16522
+        "code": "2535",
+        "name": "達欣工",
+        "net_lots": 35586
       },
       {
-        "code": "00981A",
-        "name": "主動統一台股增長",
-        "net_lots": 13108
+        "code": "009816",
+        "name": "凱基台灣TOP50",
+        "net_lots": 25747
       },
       {
-        "code": "00712",
-        "name": "復華富時不動產",
-        "net_lots": 12565
+        "code": "00400A",
+        "name": "主動國泰動能高息",
+        "net_lots": 21419
+      },
+      {
+        "code": "3481",
+        "name": "群創",
+        "net_lots": 21080
       },
       {
         "code": "6285",
         "name": "啟碁",
-        "net_lots": 12540
+        "net_lots": 14972
       },
       {
-        "code": "2002",
-        "name": "中鋼",
-        "net_lots": 11070
+        "code": "6770",
+        "name": "力積電",
+        "net_lots": 14713
       },
       {
-        "code": "3231",
-        "name": "緯創",
-        "net_lots": 10951
+        "code": "2303",
+        "name": "聯電",
+        "net_lots": 13597
       }
     ],
     "top_sell": [
       {
         "code": "00406A",
         "name": "主動中信台灣收益",
-        "net_lots": -237355
+        "net_lots": -143307
       },
       {
         "code": "00632R",
         "name": "元大台灣50反1",
-        "net_lots": -108930
+        "net_lots": -85061
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "net_lots": -27602
       },
       {
         "code": "2891",
         "name": "中信金",
-        "net_lots": -64422
+        "net_lots": -26620
       },
       {
-        "code": "2344",
-        "name": "華邦電",
-        "net_lots": -31461
+        "code": "2880",
+        "name": "華南金",
+        "net_lots": -21069
+      },
+      {
+        "code": "2313",
+        "name": "華通",
+        "net_lots": -13690
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金",
+        "net_lots": -11381
+      },
+      {
+        "code": "00676R",
+        "name": "富邦臺灣加權反1",
+        "net_lots": -10234
       },
       {
         "code": "1802",
         "name": "台玻",
-        "net_lots": -24625
+        "net_lots": -9969
       },
       {
-        "code": "0053",
-        "name": "元大科技市值",
-        "net_lots": -19610
-      },
-      {
-        "code": "00403A",
-        "name": "主動統一升級50",
-        "net_lots": -17248
-      },
-      {
-        "code": "00664R",
-        "name": "國泰臺灣加權反1",
-        "net_lots": -16587
-      },
-      {
-        "code": "00918",
-        "name": "大華優利高填息30",
-        "net_lots": -15264
-      },
-      {
-        "code": "0056",
-        "name": "元大高股息",
-        "net_lots": -15178
+        "code": "00953B",
+        "name": "群益優選非投等債",
+        "net_lots": -9458
       }
     ]
   },
