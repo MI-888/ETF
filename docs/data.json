@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T17:19:06+00:00",
+  "generated_at_utc": "2026-12-28T20:57:34+00:00",
   "price_as_of": "2026-12-24",
   "etfs": [
     {
@@ -17,9 +17,9 @@
       "next_distribution": {
         "date": "2027-03-18",
         "confirmed": false,
-        "days": 83
+        "days": 80
       },
-      "annualized_volatility_pct": 34.23298801823854
+      "annualized_volatility_pct": 33.11526398281787
     },
     {
       "code": "00956",
@@ -36,9 +36,9 @@
       "next_distribution": {
         "date": "2027-01-18",
         "confirmed": false,
-        "days": 24
+        "days": 21
       },
-      "annualized_volatility_pct": 19.873558171209357
+      "annualized_volatility_pct": 19.698457527352545
     },
     {
       "code": "00771",
@@ -55,9 +55,9 @@
       "next_distribution": {
         "date": "2027-02-19",
         "confirmed": false,
-        "days": 56
+        "days": 53
       },
-      "annualized_volatility_pct": 11.893548109498523
+      "annualized_volatility_pct": 11.281232854909359
     },
     {
       "code": "00960",
@@ -74,9 +74,9 @@
       "next_distribution": {
         "date": "2027-01-18",
         "confirmed": false,
-        "days": 24
+        "days": 21
       },
-      "annualized_volatility_pct": 31.38803458689451
+      "annualized_volatility_pct": 31.114250390777993
     },
     {
       "code": "00972",
@@ -93,9 +93,9 @@
       "next_distribution": {
         "date": "2027-03-17",
         "confirmed": false,
-        "days": 82
+        "days": 79
       },
-      "annualized_volatility_pct": 22.952441038135348
+      "annualized_volatility_pct": 22.743894341746117
     },
     {
       "code": "00717",
@@ -112,9 +112,9 @@
       "next_distribution": {
         "date": "2027-01-18",
         "confirmed": false,
-        "days": 24
+        "days": 21
       },
-      "annualized_volatility_pct": 18.570210985152762
+      "annualized_volatility_pct": 18.338215739736917
     }
   ],
   "green_energy": {
@@ -137,7 +137,7 @@
       },
       {
         "code": "3708",
-        "name": "上緯投控",
+        "name": "上緯控股",
         "close": 93.9,
         "change": 1.6,
         "pct": 1.7334777898158178
