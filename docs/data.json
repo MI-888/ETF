@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T22:51:01+00:00",
+  "generated_at_utc": "2026-12-31T18:01:19+00:00",
   "price_as_of": "2026-12-30",
   "etfs": [
     {
@@ -17,9 +17,9 @@
       "next_distribution": {
         "date": "2027-03-18",
         "confirmed": false,
-        "days": 78
+        "days": 77
       },
-      "annualized_volatility_pct": 32.85316374727693
+      "annualized_volatility_pct": 34.25176410266827
     },
     {
       "code": "00956",
@@ -36,9 +36,9 @@
       "next_distribution": {
         "date": "2027-01-18",
         "confirmed": false,
-        "days": 19
+        "days": 18
       },
-      "annualized_volatility_pct": 19.634761216736216
+      "annualized_volatility_pct": 19.43604480452911
     },
     {
       "code": "00771",
@@ -55,9 +55,9 @@
       "next_distribution": {
         "date": "2027-02-19",
         "confirmed": false,
-        "days": 51
+        "days": 50
       },
-      "annualized_volatility_pct": 11.508636040454244
+      "annualized_volatility_pct": 11.465738994381546
     },
     {
       "code": "00717",
@@ -74,9 +74,9 @@
       "next_distribution": {
         "date": "2027-01-18",
         "confirmed": false,
-        "days": 19
+        "days": 18
       },
-      "annualized_volatility_pct": 18.235200471293865
+      "annualized_volatility_pct": 18.082752947404455
     },
     {
       "code": "00972",
@@ -93,9 +93,9 @@
       "next_distribution": {
         "date": "2027-03-17",
         "confirmed": false,
-        "days": 77
+        "days": 76
       },
-      "annualized_volatility_pct": 22.721943617540536
+      "annualized_volatility_pct": 22.503922786525045
     },
     {
       "code": "00960",
@@ -112,9 +112,9 @@
       "next_distribution": {
         "date": "2027-01-18",
         "confirmed": false,
-        "days": 19
+        "days": 18
       },
-      "annualized_volatility_pct": 29.185544605378865
+      "annualized_volatility_pct": 28.982761985274973
     }
   ],
   "green_energy": {
